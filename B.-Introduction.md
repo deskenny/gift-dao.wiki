@@ -4,7 +4,7 @@ The central tenant of a traditional gift card system is through retailers offeri
 In addition traditional gift card systems secure revenue through 'breakage'. Breakage occurs when the gift cards remain unspent, through loss or expiry of the card. This puts the consumer at a disadvantage. 
 
 ## The Proposed System
-Under the proposed GiftDAO system the discount necessary to be given by the retailer will be a flat 5%. The retailer will receive an additional rebate in proportion to their holdings of GiftDAO tokens and their total redemption amount in the period. In this way, the retailer could potentially reduce the discount they must prefer to the GiftDAO system to 0. To do this they would need to hold the same proportion of GiftDAO tokens as the proportion of their days redemptions out of total redemptions. 
+Under the proposed GiftDAO system the discount necessary to be given by the retailer will be a flat 5%. The retailer will receive an additional rebate in proportion to their holdings of GiftDAO tokens and their total redemption amount in the period. In this way, the retailer could potentially reduce the discount they must prefer to the GiftDAO system to 0. To do this they would need to hold the same proportion of GiftDAO tokens as the proportion of their redemptions out of total redemptions for that period. 
 
 ### First lets define some terms
 * **Ether redeem token** - Token representing a traditional gift card, typically held by consumers
