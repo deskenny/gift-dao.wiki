@@ -1,6 +1,6 @@
 # The team:
 
-### 1. Des Kenny
+### 1. Name withheld
 Software developer, agile alliance certified scrum master, software engineering manager and practitioner with over 20 years experience developing and managing teams to deliver software projects.
 
 ### 2. Name withheld
