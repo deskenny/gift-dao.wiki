@@ -4,7 +4,7 @@ The central tenant of a traditional gift card system is through retailers offeri
 In addition traditional gift card systems secure revenue through 'breakage'. Breakage occurs when the gift cards remain unspent, through loss or expiry of the card. This puts the consumer at a disadvantage. 
 
 ### First lets define some terms
-* **Ether redeem card** - Card representing a traditional gift card, typically held by consumers
+* **Ether redeem card** - Card representing a traditional gift card, typically held by consumers and associated with a users ethereum wallet
 * **GiftDAO token** - Token representing participation in the GiftDAO system, typically held by retailers
 * **GiftDAO Bank** - An account which stores the ether paid by the consumer until redeem token is spent by consumer
 * **Rebate calculation period** - The amount of time over which the rebates are accumulated. Typically 1 day, although this could start at one week and could be reduced eventually to 1 hour later as the system grows in popularity.
