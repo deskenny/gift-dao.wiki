@@ -1,4 +1,4 @@
-## Current Systems
+* ## Current Systems
 The central tenant of a traditional gift card system is through retailers offering a discount to the gift card operators. Retailers offer this discount in order to be able to participate in the larger market of the gift card system and secure greater sales through this additional exposure. Typically the gift card operator will secure large discounts from retailers with low volume and slimmer margins from retailers with high volume. Typical discounts range from 35% for holiday and hotel chain vouchers to 2% for high volume online retailers. The retailers must negotiate this discount with the gift card operator and trust that their discount is in line with the relative volume of redemption for their chain.
 
 In addition traditional gift card systems secure revenue through 'breakage'. Breakage occurs when the gift cards remain unspent, through loss or expiry of the card. This puts the consumer at a disadvantage. 
@@ -7,24 +7,21 @@ In addition traditional gift card systems secure revenue through 'breakage'. Bre
 Under the proposed GiftDAO system the discount necessary to be given by the retailer will be a flat 5%. The retailer will receive an additional rebate in proportion to their holdings of GiftDAO tokens and their total redemption amount in the period. In this way, the retailer could potentially reduce the discount they must prefer to the GiftDAO system to 0. To do this they would need to hold the same proportion of GiftDAO tokens as the proportion of their days sales out of total sales. 
 
 ### First lets define some terms
-**Ether redeem token** - Token representing a traditional gift card, typically held by consumers
-**GiftDAO token** - Token representing participation in the GiftDAO system, typically held by retailers
-**GiftDAO Bank** - An account which stores the ether paid by the consumer until redeem token is spent by consumer
-**Rebate calculation period** - The amount of time over which the rebates are accumulated. Typically 1 day, although this could start at one week and could be reduced eventually to 1 hour later as the system grows in popularity.
+* **Ether redeem token** - Token representing a traditional gift card, typically held by consumers
+* **GiftDAO token** - Token representing participation in the GiftDAO system, typically held by retailers
+* **GiftDAO Bank** - An account which stores the ether paid by the consumer until redeem token is spent by consumer
+* **Rebate calculation period** - The amount of time over which the rebates are accumulated. Typically 1 day, although this could start at one week and could be reduced eventually to 1 hour later as the system grows in popularity.
+
+This following illustrates the retailer rebate system and the GiftDAOs commission of 2%.
 
 > Example 1
 > Customer A buys a 100 Ether redeem token. The 100 Ether are deposited in the GiftDAO Bank account and the customer receives a 100 ether redeem token associated with their account. When customer A uses their 100 Ether redeem token in "Retailer A"'s online store for 100 Ether's worth of goods, the retailer immediately receives 95 Ether from the GiftDAO Bank. The extra 5 Ether paid by the consumer moves into the rebate account. At the end of the rebate calculation period 60% of the rebate fund, 3 Ether in this single transaction example, is paid into theDAOs reward account. The remaining 40% or 2 ether is paid to the retailer. So for this example the retailer's effective discount was 2%.
 
-This illustrates the retailer rebate system and the GiftDAOs commission of 2%.
-
+This is a balanced example in that retailers had a proportion of redemptions appropriate to their GiftDAO token ownership.
 > Example 2
 > Customer A buys a 600 Ether redeem token. The 600 Ether are deposited in the GiftDAO Bank account and the customer recieves a 600 ether redeem token associated with their account. A total of 100,000,000 GiftDAO exist and Retailer A holds 1,000,000 GiftDAO tokens, which yields an representation of 1%. Retailer B holds 5,000,000 GiftDAO tokens, which yields an representation of 5%. This representation is calculated and recorded for each participating retailer at the start of a rebate calculation period. When customer A uses their redeem token in "Retailer A"'s online store she purchases 100 Ether's worth of goods, the retailer immediately receives 95 Ether from the GiftDAO Bank. The extra 5 Ether paid by the consumer moves into the rebate account. Customer A then redeems for 500 Ether at Retailer B. Retailer B immediately receives 475 Ether. The extra 25 Ether is paid into the rebate fund. The rebate fund now contains 30 Ether. At the end of the rebate calculation period TheDAO gets 40% of the rebate fund, 12 Ether. 0.1666% (3 ether) is paid of the remainder of fund goes to Retailer A while 83.333% (15 Ether) goes to retailer B. 
 
-This is a balanced example in that retailers had a proportion of redemptions appropriate to their GiftDAO token ownership.
-
-
-
 ## Creation of the GiftDAO
-On launch all current DTH holders will automatically be awarded GiftDAO tokens (GDT) in exactly the same proportion they currently hold in TheDAO. That is to say, if there are 115,000,000 DTH there will be 115,000,000 GDT which on launch of GiftDAO will be instantly trade-able. In this way, even if the proposal to form GiftDAO succeeds but a minority of DTH owners do not want to participate they may liquidate their holdings.
+On launch all current DTH holders will automatically be awarded GiftDAO tokens (GDT) in exactly the same proportion they currently hold in TheDAO. That is to say, if there are 115,000,000 DTH there will be 115,000,000 GDT which on launch of GiftDAO will be instantly trade-able. In this way, even if the proposal to form GiftDAO succeeds but a minority of DTH owners do not want to participate they may liquidate their holdings. Retailers who want to participate in the GiftDAO system will have motivation to purchase these tokens
 
 [Next - Thesis](https://github.com/deskenny/gift-dao/wiki/C.-Thesis)
