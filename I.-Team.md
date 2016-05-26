@@ -1,7 +1,7 @@
 # The Company:
 Software Alley Ltd, is limited company registered in Ireland since 2003, supplying software services to the fin tech and gift card industries since inception.
 
-# The team:
+# The Team:
 
 ### 1. Name withheld
 Software developer, agile alliance certified scrum master, software engineering manager and practitioner with over 20 years experience developing and managing teams to deliver software projects.
