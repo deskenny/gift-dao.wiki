@@ -1,4 +1,4 @@
-There are three main benefits for the DAO/DTH Holders
+There are three main benefits for TheDAO and DTH Holders
 
 ### Reward Token
 For every redemption that is facilitated by the GiftDAO system a 2% fee will be recouped by TheDAO. This fee will be payable in a relatively short period of time (estimate 9 months) when the system goes live and starts to gather interest from consumers. This reward, paid weekly initially, followed by daily, will grow quickly as the GiftDAO gains more merchants and more end users. This will be a rapid ramp up period.
