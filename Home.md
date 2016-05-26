@@ -15,7 +15,7 @@ D. [Timescale](https://github.com/deskenny/gift-dao/wiki/D.-Timescale)
 
 E. [Benefit For DAO](https://github.com/deskenny/gift-dao/wiki/E.-Benefit-For-DAO)
 
-F. [Payment Terms](https://github.com/deskenny/gift-dao/wiki/F.-Paymentterms)
+F. [Payment Terms](https://github.com/deskenny/gift-dao/wiki/F.-Payment-Terms)
 
 G. [Market Metrics](https://github.com/deskenny/gift-dao/wiki/G.Marketmetrics)
 
