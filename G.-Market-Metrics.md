@@ -1,15 +1,15 @@
-# Incumbent Systems
+## Incumbent Systems
 Four main types of Gift card system exist today
 * Electronic gift certificates which can exchanged for single retailers
 * Physical gift certificates that are issued for single stores
 * Electronic gift certificates which can exchanged for electronic gift certificates in single stores
 * Physical gift certificates that are issued for use across multiple stores with large margins for system operators
 
-# Market Size
+## Market Size
 
-# Opportunity to disrupt
+## Opportunity to disrupt
 
-# Growth Targets
+## Growth Targets
 
 
 [Next - IP Rights](https://github.com/deskenny/gift-dao/wiki/H.-IP-Rights)
