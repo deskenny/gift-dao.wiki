@@ -9,4 +9,4 @@ The team:
 A multi disciplinary team capable of delivering a quality product to the DAO.
 
 
-[Next - The Legitimacy of the DAO Token Sale](https://github.com/Otonomos/smart-equity/wiki/D.-THE-LEGITIMACY-OF-THE-DAO-TOKEN-SALE)
+[Next - Conclusion](https://github.com/deskenny/gift-dao/wiki/J.-Conclusion)
