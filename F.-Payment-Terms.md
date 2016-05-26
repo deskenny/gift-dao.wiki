@@ -1,11 +1,11 @@
 
 | Title | Ether | Euro |
 |--------------------------|-------|--------|
-| Project Manager | 9k | 99,900 |
 | Developer | 9k | 99,900 |
 | Developer | 9k | 99,900 |
 | Developer | 9k | 99,900 |
 | Financial tester | 9k | 99,900 |
+| Project Manager | 9k | 99,900 |
 | Marketer | 9k | 99,900 |
 | External auditor of code | 12k | 133,200 |
 | Bug bounty | 2k | 22,200 |
