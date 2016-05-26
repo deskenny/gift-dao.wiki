@@ -8,4 +8,4 @@ In this respect, Daniel Larrimer, who stood at the cradle of BitShares, perhaps 
 
 **It is this very legal conundrum of The DAO wanting to break free from how working capital is currently allocated to ventures in need of funding, whilst preserving legal integrity without The DAO itself having to become a legal entity, that Otonomos proposes to solve.**
 
-[Next - Thesis](https://github.com/Otonomos/smart-equity/wiki/C.-THESIS)
+[Next - Thesis](https://github.com/deskenny/gift-dao/wiki/C.-Thesis)
