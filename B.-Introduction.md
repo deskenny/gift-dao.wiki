@@ -1,7 +1,7 @@
 ## Current Systems
 The central tenant of a traditional gift card system is through retailers offering a discount to the gift card operators. Retailers offer this discount in order to be able to participate in the larger market of the gift card system and secure greater sales through this additional exposure. Typically the gift card operator will secure large discounts from retailers with low volume and slimmer margins from retailers with high volume. Typical discounts range from 35% for holiday and hotel chain vouchers to 2% for high volume online retailers. The retailers must negotiate this discount with the gift card operator and trust that their discount is in line with the relative volume of redemption for their chain.
 
-In addition traditional gift card systems secure additional revenue through 'breakage'. Breakage occurs when the gift cards remain unspent, through loss or expiry of the card. This puts the consumer at a disadvantage. 
+In addition traditional gift card systems secure revenue through 'breakage'. Breakage occurs when the gift cards remain unspent, through loss or expiry of the card. This puts the consumer at a disadvantage. 
 
 ## The Proposed System
 Under the proposed GiftDAO system the discount necessary to be given by the retailer will be a flat 5%. Then the retailer will receive an additional rebate in proportion to their holdings of GiftDAO tokens and their total redemption amount in the period. In this way, the retailer could potentially reduce the discount they must prefer to the GiftDAO system to 0. To do this they would need to hold the same proportion of GiftDAO tokens as the proportion of their days sales out of total sales. 
