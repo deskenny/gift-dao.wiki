@@ -21,8 +21,8 @@ G. [Market Metrics](https://github.com/deskenny/gift-dao/wiki/G.-Market-Metrics)
 
 H. [IP rights](https://github.com/deskenny/gift-dao/wiki/H.-IP-Rrights)
 
-I. [Team](https://github.com/deskenny/gift-dao/wiki/I.Team)
+I. [Team](https://github.com/deskenny/gift-dao/wiki/I.-Team)
 
-J. [Conclusion](https://github.com/deskenny/gift-dao/wiki/J.Conclusion)
+J. [Conclusion](https://github.com/deskenny/gift-dao/wiki/J.-Conclusion)
 
 
