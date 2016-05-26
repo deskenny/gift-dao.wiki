@@ -9,4 +9,4 @@ Our thesis, which we hope to technologically fortify and legally validate, is th
 Testing this will provide a template for all future DAOs, and hence ultimately benefit all participants in a post-capitalist, “participalist” economy in which anybody with access to a computer and the internet can flexibly collaborate and frictionlessly invest in projects most people want to see happen.
 
 
-[Next - The Legitimacy of the DAO Token Sale](https://github.com/Otonomos/smart-equity/wiki/D.-THE-LEGITIMACY-OF-THE-DAO-TOKEN-SALE)
+[Finished- Home](https://github.com/deskenny/gift-dao/wiki)
