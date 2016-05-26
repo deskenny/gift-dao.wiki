@@ -7,7 +7,7 @@ Advantages for the individual purchasing Gift DAO cards are the guarantee that i
 The individual who receives the Gift DAO card has the choice to redeem their gift from hundreds of online stores.
 
 ### **3. The DAO** 
-The DAO receives 1% commission on all purchases
+The DAO receives 2% commission on all purchases
 
 ### **4. The DAO Token Holders** 
 The DAO Token holders can trade their GiftDAO tokens independently of TheDAO tokens. If they choose to keep their tokens they will receive their portion of the commission through reward tokens. The commission is calculated and delivered daily.
