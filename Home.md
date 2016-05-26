@@ -1,7 +1,28 @@
-Welcome to the gift-dao wiki!
+# PROPOSAL - Gift DAO - A provably fair gift card system owned by the DAO
+
+**Important note to reviewers: this document is provided "AS IS" for prospective DAO Token Holders to review. All smart contracts code submitted as part of this proposal is concept only and has yet to be verified and validated and should therefore not be considered production-ready. This proposal should in no way be construed as legal advice.**
 
 
-Awesome start for cloning!
+TABLE OF CONTENTS
 
-Here's an update
-And another update from opposite direction
+A. [Summary](https://github.com/deskenny/gift-dao/wiki/summary)
+
+B. [Introduction](https://github.com/deskenny/gift-dao/wiki/introduction)
+
+C. [Thesis](https://github.com/deskenny/gift-dao/wiki/thesis)
+
+D. [Timescale](https://github.com/deskenny/gift-dao/wiki/timescale)
+
+E. [Benefit For DAO](https://github.com/deskenny/gift-dao/wiki/benefit)
+
+F. [Payment Terms](https://github.com/deskenny/gift-dao/wiki/paymentterms)
+
+F. [Market Metrics](https://github.com/deskenny/gift-dao/wiki/marketmetrics)
+
+G. [IP rights](https://github.com/deskenny/gift-dao/wiki/iprights)
+
+H. [Team](https://github.com/deskenny/gift-dao/wiki/team)
+
+I. [Conclusion](https://github.com/deskenny/gift-dao/wiki/conclusion)
+
+
