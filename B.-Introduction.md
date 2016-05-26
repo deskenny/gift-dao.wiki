@@ -3,14 +3,15 @@ The central tenant of a traditional gift card system is through retailers offeri
 
 In addition traditional gift card systems secure revenue through 'breakage'. Breakage occurs when the gift cards remain unspent, through loss or expiry of the card. This puts the consumer at a disadvantage. 
 
-## The Proposed System
-Under the proposed GiftDAO system the discount necessary to be given by the retailer will be a flat 5%. The retailer will receive an additional rebate in proportion to their holdings of GiftDAO tokens and their total redemption amount in the period. In this way, the retailer could potentially reduce the discount they must prefer to the GiftDAO system to 0. To do this they would need to hold the same proportion of GiftDAO tokens as the proportion of their redemptions out of total redemptions for that period. 
-
 ### First lets define some terms
 * **Ether redeem token** - Token representing a traditional gift card, typically held by consumers
 * **GiftDAO token** - Token representing participation in the GiftDAO system, typically held by retailers
 * **GiftDAO Bank** - An account which stores the ether paid by the consumer until redeem token is spent by consumer
 * **Rebate calculation period** - The amount of time over which the rebates are accumulated. Typically 1 day, although this could start at one week and could be reduced eventually to 1 hour later as the system grows in popularity.
+* **Redemption** - The process of presenting a redeem token in exchange for a product.
+
+## The Proposed System
+Under the proposed GiftDAO system the discount necessary to be given by the retailer will be a flat 5%. The retailer will receive an additional rebate in proportion to their holdings of GiftDAO tokens and their total redemption amount in the period. In this way, the retailer could potentially reduce the discount they must prefer to the GiftDAO system to 0. To do this they would need to hold the same proportion of GiftDAO tokens as the proportion of their redemptions out of total redemptions for that period. 
 
 This following illustrates the retailer rebate system and the GiftDAOs commission of 2%.
 
