@@ -2,7 +2,7 @@
 
 To go from inception to maintenance it is estimated will take one year.
 
-## 1. Phase 1 - Inception
+### ## 1. Phase 1 - Inception
 During this phase we will garner feedback and expand further on some initial proof of concepts.
 
 ## 2. Phase 2 - Development
