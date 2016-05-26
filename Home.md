@@ -17,12 +17,12 @@ E. [Benefit For DAO](https://github.com/deskenny/gift-dao/wiki/benefit)
 
 F. [Payment Terms](https://github.com/deskenny/gift-dao/wiki/paymentterms)
 
-F. [Market Metrics](https://github.com/deskenny/gift-dao/wiki/marketmetrics)
+G. [Market Metrics](https://github.com/deskenny/gift-dao/wiki/marketmetrics)
 
-G. [IP rights](https://github.com/deskenny/gift-dao/wiki/iprights)
+H. [IP rights](https://github.com/deskenny/gift-dao/wiki/iprights)
 
-H. [Team](https://github.com/deskenny/gift-dao/wiki/team)
+I. [Team](https://github.com/deskenny/gift-dao/wiki/team)
 
-I. [Conclusion](https://github.com/deskenny/gift-dao/wiki/conclusion)
+J. [Conclusion](https://github.com/deskenny/gift-dao/wiki/conclusion)
 
 
