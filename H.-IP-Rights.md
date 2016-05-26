@@ -1,1 +1,1 @@
-The DAO will own all rights to the gift card system. Software Alley are simply a contract software development company and will retain no rights to the intellectual property of the code developed. All code will be distributed under MIT licence. 
+The contractor will relinquish all rights to the gift card system and software developed as part of this systems implementation. Software Alley are simply a contract software development company and will retain no rights. All code will be distributed under MIT licence. 
