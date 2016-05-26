@@ -12,8 +12,9 @@ We will develop using the scrum software development framework and a one week it
 During this phase development will be reduced, but ongoing. In addition merchants will be targeted and signed up into the system. This will involve liaising both with the merchants business teams and also their technical teams to facilitate website checkout changes to add additional payment options.
 
 ### 4. Consumer Marketing Phase 
-During this phase of operation development will be complete and 
+During this phase of operation development will be complete and we will be conducting consumer marketing to spread the news about GiftDAO.
 
 ### 5. Maintenance Phase 
+This will be an indefinite phase, through which minor bugs may need to be addressed, or system enhancements voted for. This will be achieved by future proposals to the DAO and may be conducted by a separate team.
 
 [Next - Benefit for the DAO and DTH Holders](https://github.com/deskenny/gift-dao/wiki/E.-Benefit-For-DAO)
