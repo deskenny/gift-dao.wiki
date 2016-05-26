@@ -5,7 +5,7 @@
 
 TABLE OF CONTENTS
 
-A. [Summary](https://github.com/deskenny/gift-dao/wiki/summary)
+A. [Summary](https://github.com/deskenny/gift-dao/wiki/A.Summary)
 
 B. [Introduction](https://github.com/deskenny/gift-dao/wiki/introduction)
 
