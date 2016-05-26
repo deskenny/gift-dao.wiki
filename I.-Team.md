@@ -7,7 +7,7 @@ Software Alley Ltd, is limited company registered in Ireland since 2003, supplyi
 Software developer, agile alliance certified scrum master, software engineering manager and practitioner with over 20 years experience developing and managing teams to deliver software projects.
 
 ### 2. Name temporarily withheld
-Certified chartered accountant, with 5 years audit and company accounting experience.
+Certified chartered accountant, with 5 years audit and company accounting experience in addition to software test experience.
 
 ### 3. Name temporarily withheld 
 Talented software developer with 18 years experience developing and delivering successful software projects.
