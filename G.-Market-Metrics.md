@@ -1,7 +1,9 @@
 # Incumbent Systems
-Two main types of Gift card system exist today
-1. Electronic gift certificates which can exchanged for Merchant gift certificates
-2. Physical gift certificates that allow users redeem from multiple stores
+Four main types of Gift card system exist today
+* Electronic gift certificates which can exchanged for single retailers
+* Physical gift certificates that are issued for single stores
+* Electronic gift certificates which can exchanged for electronic gift certificates in single stores
+* Physical gift certificates that are issued for use across multiple stores with large margins for system operators
 
 
 
