@@ -9,7 +9,7 @@ Under the proposed GiftDAO system the discount necessary to be given by the reta
 ### First lets define some terms
 **Ether redeem token** - Token representing a traditional gift card, typically held by consumers
 **GiftDAO token** - Token representing participation in the GiftDAO system, typically held by retailers
-**GiftDAO Bank** - An account which stores the ether paid by the consumer until redeem token is spent by consumer 
+**GiftDAO Bank** - An account which stores the ether paid by the consumer until redeem token is spent by consumer
 **Rebate calculation period** - The amount of time over which the rebates are accumulated. Typically 1 day, although this could start at one week and could be reduced eventually to 1 hour later as the system grows in popularity.
 
 > Example 1
