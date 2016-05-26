@@ -4,7 +4,7 @@ There are several actors in the gift dao system
 Advantages for the individual purchasing "Ether redeem cards" are the guarantee that if the card is not used by the receiver within a one year period, they will receive a full refund of the purchase price rather than the gift card operator.
 
 ### **2. The Receiver** 
-The individual who receives the "Ether redeem card" has the choice to redeem their gift from hundreds of online stores.
+The individual who receives the "Ether redeem card" has the choice to redeem their gift from hundreds of online stores. The can redeem or part or full the value of the card, allowing a single card to be used for multiple purchases across multiple retailer sites.
 
 ### **3. The DAO** 
 The DAO receives 2% commission on all redemptions.
