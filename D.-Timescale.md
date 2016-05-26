@@ -1,6 +1,6 @@
 # Timescale 
 
-To go from inception to maintenance it is estimated will take one year.
+To go from inception to maintenance it is estimated will take one year. The GiftDAO system will potentially yield returns to DTH owners after 9 months.
 
 ### 1. Inception Phase
 During this phase we will garner feedback and expand further on some initial proof of concepts. This will be approximately 1 month.
