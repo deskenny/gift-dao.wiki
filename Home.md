@@ -19,7 +19,7 @@ F. [Payment Terms](https://github.com/deskenny/gift-dao/wiki/F.-Payment-Terms)
 
 G. [Market Metrics](https://github.com/deskenny/gift-dao/wiki/G.-Market-Metrics)
 
-H. [IP rights](https://github.com/deskenny/gift-dao/wiki/H.-IP-Rrights)
+H. [IP rights](https://github.com/deskenny/gift-dao/wiki/H.-IP-Rights)
 
 I. [Team](https://github.com/deskenny/gift-dao/wiki/I.-Team)
 
