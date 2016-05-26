@@ -9,20 +9,20 @@ A. [Summary](https://github.com/deskenny/gift-dao/wiki/A.-Summary)
 
 B. [Introduction](https://github.com/deskenny/gift-dao/wiki/B.-Introduction)
 
-C. [Thesis](https://github.com/deskenny/gift-dao/wiki/C. -Thesis)
+C. [Thesis](https://github.com/deskenny/gift-dao/wiki/C.-Thesis)
 
-D. [Timescale](https://github.com/deskenny/gift-dao/wiki/D. -Timescale)
+D. [Timescale](https://github.com/deskenny/gift-dao/wiki/D.-Timescale)
 
-E. [Benefit For DAO](https://github.com/deskenny/gift-dao/wiki/E. -Benefit)
+E. [Benefit For DAO](https://github.com/deskenny/gift-dao/wiki/E.-Benefit)
 
-F. [Payment Terms](https://github.com/deskenny/gift-dao/wiki/paymentterms)
+F. [Payment Terms](https://github.com/deskenny/gift-dao/wiki/F.-Paymentterms)
 
-G. [Market Metrics](https://github.com/deskenny/gift-dao/wiki/marketmetrics)
+G. [Market Metrics](https://github.com/deskenny/gift-dao/wiki/G.Marketmetrics)
 
-H. [IP rights](https://github.com/deskenny/gift-dao/wiki/iprights)
+H. [IP rights](https://github.com/deskenny/gift-dao/wiki/H.Iprights)
 
-I. [Team](https://github.com/deskenny/gift-dao/wiki/team)
+I. [Team](https://github.com/deskenny/gift-dao/wiki/I.Team)
 
-J. [Conclusion](https://github.com/deskenny/gift-dao/wiki/conclusion)
+J. [Conclusion](https://github.com/deskenny/gift-dao/wiki/J.Conclusion)
 
 
