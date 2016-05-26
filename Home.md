@@ -5,15 +5,15 @@
 
 TABLE OF CONTENTS
 
-A. [Summary](https://github.com/deskenny/gift-dao/wiki/A.Summary)
+A. [Summary](https://github.com/deskenny/gift-dao/wiki/A.-Summary)
 
-B. [Introduction](https://github.com/deskenny/gift-dao/wiki/introduction)
+B. [Introduction](https://github.com/deskenny/gift-dao/wiki/B.-Introduction)
 
-C. [Thesis](https://github.com/deskenny/gift-dao/wiki/thesis)
+C. [Thesis](https://github.com/deskenny/gift-dao/wiki/C. -Thesis)
 
-D. [Timescale](https://github.com/deskenny/gift-dao/wiki/timescale)
+D. [Timescale](https://github.com/deskenny/gift-dao/wiki/D. -Timescale)
 
-E. [Benefit For DAO](https://github.com/deskenny/gift-dao/wiki/benefit)
+E. [Benefit For DAO](https://github.com/deskenny/gift-dao/wiki/E. -Benefit)
 
 F. [Payment Terms](https://github.com/deskenny/gift-dao/wiki/paymentterms)
 
