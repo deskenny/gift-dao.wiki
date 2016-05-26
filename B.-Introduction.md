@@ -7,10 +7,10 @@ In addition traditional gift card systems secure revenue through 'breakage'. Bre
 Under the proposed GiftDAO system the discount necessary to be given by the retailer will be a flat 5%. The retailer will receive an additional rebate in proportion to their holdings of GiftDAO tokens and their total redemption amount in the period. In this way, the retailer could potentially reduce the discount they must prefer to the GiftDAO system to 0. To do this they would need to hold the same proportion of GiftDAO tokens as the proportion of their days sales out of total sales. 
 
 ### First lets define some terms
-Ether redeem token - Token representing a traditional gift card, typically held by consumers
-GiftDAO token - Token representing participation in the GiftDAO system, typically held by retailers
-GiftDAO Bank - An account which stores the ether paid by the consumer until redeem token is spent by consumer 
-Rebate calculation period - The amount of time over which the rebates are accumulated. Typically 1 day, although this could start at one week and could be reduced eventually to 1 hour later as the system grows in popularity.
+**Ether redeem token** - Token representing a traditional gift card, typically held by consumers
+**GiftDAO token** - Token representing participation in the GiftDAO system, typically held by retailers
+**GiftDAO Bank** - An account which stores the ether paid by the consumer until redeem token is spent by consumer 
+**Rebate calculation period** - The amount of time over which the rebates are accumulated. Typically 1 day, although this could start at one week and could be reduced eventually to 1 hour later as the system grows in popularity.
 
 > Example 1
 > Customer A buys a 100 Ether redeem token. The 100 Ether are deposited in the GiftDAO Bank account and the customer receives a 100 ether redeem token associated with their account. When customer A uses their 100 Ether redeem token in "Retailer A"'s online store for 100 Ether's worth of goods, the retailer immediately receives 95 Ether from the GiftDAO Bank. The extra 5 Ether paid by the consumer moves into the rebate account. At the end of the rebate calculation period 60% of the rebate fund, 3 Ether in this single transaction example, is paid into theDAOs reward account. The remaining 40% or 2 ether is paid to the retailer. So for this example the retailer's effective discount was 2%.
