@@ -13,7 +13,7 @@ C. [Thesis](https://github.com/deskenny/gift-dao/wiki/C.-Thesis)
 
 D. [Timescale](https://github.com/deskenny/gift-dao/wiki/D.-Timescale)
 
-E. [Benefit For DAO](https://github.com/deskenny/gift-dao/wiki/E.-Benefit)
+E. [Benefit For DAO](https://github.com/deskenny/gift-dao/wiki/E.-Benefit-For-DAO)
 
 F. [Payment Terms](https://github.com/deskenny/gift-dao/wiki/F.-Paymentterms)
 
