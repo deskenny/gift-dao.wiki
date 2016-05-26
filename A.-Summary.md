@@ -1,4 +1,4 @@
-In this proposal to The DAO, we examine how DAO Token Holders (“DTH”) could achieve launch and run a Gift card system which would generate revenue for the DAO within 9-12 months.
+In this proposal to The DAO, we examine how DAO Token Holders (“DTH”) could launch and run a gift card system which would generate revenue for the DAO within 9-12 months.
 
 We start with an outline of the proposal at a high level, considering the roles of all stakeholders in the system and what the advantages for them are over current gift card mechanisms.
 
