@@ -1,8 +1,8 @@
 ## Incumbent Systems
 There are many types of Gift card system in existence today
 
-1. Electronic gift certificates which can exchanged for single retailers
-2. Physical gift certificates that are issued for single stores
+1.  Electronic gift certificates which can exchanged for single retailers
+2.  Physical gift certificates that are issued for single stores
 3.  Electronic gift certificates which can exchanged for electronic gift certificates in single stores
 4.  Physical gift certificates that are issued for use across multiple stores with large margins for system operators. An example of this in the republic of ireland and united kingdom is [One For All] (https://www.one4allgiftcard.co.uk/)
 5.  Crypto based gift certificates.
@@ -24,6 +24,10 @@ Estimates for the Irish gift card market are [600 million] (http://www.irishtime
 The electronic gifting part of the US market of 130 billion is limited to 18 billion (2015), in part due to the business negotiation and middleman problems, which GiftDAO will solve. The opportunity for new and novel approach free from counter party risk and provably fair amongst those who participate, present a substantial opportunity to disrupt. There is massive potential to replace the incumbent, inefficient Gift Card players, through this innovative technology allowing for greater participation and easier access to multi merchant systems. Combining GiftDAO with the ethereum computer (slockit) for point of sale integration into the GiftDAO network would open up an even bigger potential gift card market than that which exists today. This would enable smaller stores, for which the setup of gift card systems are simply too complex and expensive to manage to participate and offer Gift cards where today they would nonviable. A second reason that gift cards from small merchants in the current market is nonviable is evident when we consider the consumer experience of receiving a gift card for single Mom and Pop store.
 
 ## Growth Targets
-
+|  	| Year 0 	| Year 1 	| Year 2 	| Year 3 	|
+|--------------------------	|--------	|--------	|--------	|--------	|
+| Total turnover 	| 0 	| 100 	| 2000 	| 5000 	|
+| TheDAO return ETH (,000) 	| 0 	| 2 	| 40 	| 100 	|
+| TheDAO return USD (,000) 	| 0 	| 21.2 	| 424 	| 1060 	|
 
 [Next - IP Rights](https://github.com/deskenny/gift-dao/wiki/H.-IP-Rights)
