@@ -6,10 +6,14 @@ There are many types of Gift card system in existence today
 * Electronic gift certificates which can exchanged for electronic gift certificates in single stores
 * Physical gift certificates that are issued for use across multiple stores with large margins for system operators. An example of this in the republic of ireland and united kingdom is [One For All] (https://www.one4allgiftcard.co.uk/)
 * Crypto based gift certificates 
-[pock-io] http://www.coindesk.com/pock-io-gift-card-service-germany-france/
+[pock-io] (http://www.coindesk.com/pock-io-gift-card-service-germany-france/)
+
 [Gyft] (https://www.gyft.com/bitcoin/)
+
 [EGifter] (https://www.egifter.com/bitcoin/)
+
 [cryptodechange](https://www.cryptodechange.com/)
+
 All of these gift certificate provides allow users to exchange crypto currencies for traditional electronic or physical gift cards. For the consumer this means the choice has been made as to which retailer the card can be redeemed. 
 
 ## Market Size
