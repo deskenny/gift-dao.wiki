@@ -8,10 +8,10 @@ There are many types of Gift card system in existence today
 5.  Crypto based gift certificates.
 All of these gift certificate provides allow users to exchange crypto currencies for traditional electronic or physical gift cards. For the consumer this means the choice has been made as to which retailer the card can be redeemed. They then have the problem of 'breakage'.
 
-+ [pock-io] (http://www.coindesk.com/pock-io-gift-card-service-germany-france/)
-+ [Gyft] (https://www.gyft.com/bitcoin/)
-+ [EGifter] (https://www.egifter.com/bitcoin/)
-+ [cryptodechange](https://www.cryptodechange.com/)
+   + [pock-io] (http://www.coindesk.com/pock-io-gift-card-service-germany-france/)
+   + [Gyft] (https://www.gyft.com/bitcoin/)
+   + [EGifter] (https://www.egifter.com/bitcoin/)
+   + [cryptodechange](https://www.cryptodechange.com/)
 
 
 ## Market Size
