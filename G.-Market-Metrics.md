@@ -1,15 +1,15 @@
 ## Incumbent Systems
 There are many types of Gift card system in existence today
 
-* Electronic gift certificates which can exchanged for single retailers
-* Physical gift certificates that are issued for single stores
-* Electronic gift certificates which can exchanged for electronic gift certificates in single stores
-* Physical gift certificates that are issued for use across multiple stores with large margins for system operators. An example of this in the republic of ireland and united kingdom is [One For All] (https://www.one4allgiftcard.co.uk/)
-* Crypto based gift certificates 
-1. [pock-io] (http://www.coindesk.com/pock-io-gift-card-service-germany-france/)
-1. [Gyft] (https://www.gyft.com/bitcoin/)
-1. [EGifter] (https://www.egifter.com/bitcoin/)
-1. [cryptodechange](https://www.cryptodechange.com/)
+1. Electronic gift certificates which can exchanged for single retailers
+2. Physical gift certificates that are issued for single stores
+3.  Electronic gift certificates which can exchanged for electronic gift certificates in single stores
+4.  Physical gift certificates that are issued for use across multiple stores with large margins for system operators. An example of this in the republic of ireland and united kingdom is [One For All] (https://www.one4allgiftcard.co.uk/)
+5.  Crypto based gift certificates 
+* [pock-io] (http://www.coindesk.com/pock-io-gift-card-service-germany-france/)
+* [Gyft] (https://www.gyft.com/bitcoin/)
+* [EGifter] (https://www.egifter.com/bitcoin/)
+* [cryptodechange](https://www.cryptodechange.com/)
 
 All of these gift certificate provides allow users to exchange crypto currencies for traditional electronic or physical gift cards. For the consumer this means the choice has been made as to which retailer the card can be redeemed. 
 
