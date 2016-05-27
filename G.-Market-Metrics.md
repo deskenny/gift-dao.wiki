@@ -6,6 +6,8 @@ Four main types of Gift card system exist today
 * Physical gift certificates that are issued for use across multiple stores with large margins for system operators
 
 ## Market Size
+Estimates indicate that in the U.S. Market alone in 2015 the Gift card market was [130 billion dollars]
+(https://www.cebglobal.com/financial-services/tower-group/gift-cards.html)
 
 ## Opportunity to disrupt
 
