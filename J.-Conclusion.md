@@ -1,12 +1,14 @@
-Our thesis, which we hope to technologically fortify and legally validate, is that:
+Our thesis, which we hope to show, is that:
 
-1. The DAO, in contrast to what many seem to assume, does not need to become a body corporate in its own right in order to fund projects, including offline projects; and
+1. There is a tremendous opportunity to metamorphose the Gift Card industry by embracing the power of the sharing network and the ethereum computer. Technology limitations are about to be breached which will render possible the movement from Individual Physical Store Gift Cards, to electronically backed multi merchant, fair, gift cards.
 
-2. that despite this lack of legal personality, dividends and exit proceeds from the projects The DAO funds can flow back to the DTH without them being shareholders or members of a body corporate; and 
+2. We saw the value proposition this represented to The DAO and examined ways that DAO Token Holders, could benefit directly through commission but also harness the power of their derived 'Gift DAO Tokens'
 
-3. a high degree of safeguards about the DTH's individual participation can be achieved.
+3. We examined the timescales and saw how quite quickly we start with a simple Ether based network and use this as base on which to grow into the traditional based currency systems once other parts of the sharing network become a reality.
 
-Testing this will provide a template for all future DAOs, and hence ultimately benefit all participants in a post-capitalist, “participalist” economy in which anybody with access to a computer and the internet can flexibly collaborate and frictionlessly invest in projects most people want to see happen.
+4. We examined the payment terms with the contractor, software alley and ownership of all intellectual property.
+
+A great deal of the final vision of the gift card system, will depend on the shape and delivery of the Sharing Network and Ethereum Computer as delivered by SlockIt. It may be that during the course of their development they are forced to pivot. If this happens, we too will need to respond to change. The paraphrase the agile manifesto "We value, responding to change over following a plan"
 
 
 [Finished- Home](https://github.com/deskenny/gift-dao/wiki)
