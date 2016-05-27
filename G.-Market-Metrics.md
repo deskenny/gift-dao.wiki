@@ -24,10 +24,12 @@ Estimates for the Irish gift card market are [600 million] (http://www.irishtime
 The electronic gifting part of the US market of 130 billion is limited to 18 billion (2015), in part due to the business negotiation and middleman problems, which GiftDAO will solve. The opportunity for new and novel approach free from counter party risk and provably fair amongst those who participate, present a substantial opportunity to disrupt. There is massive potential to replace the incumbent, inefficient Gift Card players, through this innovative technology allowing for greater participation and easier access to multi merchant systems. Combining GiftDAO with the ethereum computer (slockit) for point of sale integration into the GiftDAO network would open up an even bigger potential gift card market than that which exists today. This would enable smaller stores, for which the setup of gift card systems are simply too complex and expensive to manage to participate and offer Gift cards where today they would nonviable. A second reason that gift cards from small merchants in the current market is nonviable is evident when we consider the consumer experience of receiving a gift card for single Mom and Pop store.
 
 ## Growth Targets
+Conservative growth targets are shown below. Year 0, will be for development and initial market testing. Year 1, we will show a turnover of 100,000 Ether. Year 2 towards the end of which we hope the Ethereum computer and sharing network will be live. Year 3 we anticipate no longer been limited to the Ether market and looking to challenge the non crypto Gift Card market selling and remitting in Fiat currencies.
+
 |  	| Year 0 	| Year 1 	| Year 2 	| Year 3 	|
 |--------------------------	|--------	|--------	|--------	|--------	|
-| Total turnover 	| 0 	| 100 	| 2000 	| 5000 	|
-| TheDAO return ETH (,000) 	| 0 	| 2 	| 40 	| 100 	|
-| TheDAO return USD (,000) 	| 0 	| 21.2 	| 424 	| 1060 	|
+| Total turnover (,000)	| 0 	| 100 	| 2,000 	| 50,000 	|
+| TheDAO return ETH (,000) 	| 0 	| 2 	| 40 	| 1,000 	|
+| TheDAO return USD (,000) 	| 0 	| 21.2 	| 424 	| 10,600 	|
 
 [Next - IP Rights](https://github.com/deskenny/gift-dao/wiki/H.-IP-Rights)
