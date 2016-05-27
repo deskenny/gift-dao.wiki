@@ -28,7 +28,7 @@ This following is a very simple illustration of the retailer rebate system and t
 | Rebate Account Contribution     | 5          |               | 5     | 
 | Retailer rebate                 | 3          |               | 3     | 
 | Total received by Retailer      | 98         |               | 98    |  
-| The DAO cut                     |            |   2           | 3     |  
+| The DAO cut                     |            |   2           |       |  
 
 
 The following is a balanced example in that retailers had a proportion of redemptions appropriate to their GiftDAO token ownership.
