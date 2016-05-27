@@ -51,16 +51,16 @@ The following is an unbalanced example in that one retailer has a high proportio
 > **Example 3**
 > Customer A buys a 600 Ether redeem card. The 600 Ether are deposited in the GiftDAO Bank account and the customer recieves a 600 ether redeem card associated with their account. A total of 100,000,000 GiftDAO exist and Retailer A holds 10,000,000 GiftDAO tokens, which yields an representation of 10%. Retailer B holds 5,000,000 GiftDAO tokens, which yields an representation of 5%. This representation is calculated and recorded for each participating retailer at the start of a rebate calculation period. When customer A uses their redeem token in "Retailer A"'s online store she purchases 100 Ether's worth of goods, the retailer immediately receives 95 Ether from the GiftDAO Bank. The extra 5 Ether paid by the consumer moves into the rebate account. Customer A then redeems for 500 Ether at Retailer B. Retailer B immediately receives 475 Ether. The extra 25 Ether is paid into the rebate fund. The rebate fund now contains 30 Ether. At the end of the rebate calculation period TheDAO gets 40% of the rebate fund, 12 Ether. Of the remainder 66% (12 ether) is paid to Retailer A while 33% (6 Ether) goes to retailer B. This means in total for a 100 Ether redemption retailer A received 107 Ether (more than the value of the goods they sold) while retailer B for a 500 Ether redemption received 481 Ether, or 96.2%. 
 
-|                                 | Retailer A   | Retailer B   |   | The DAO Cut | Total |
-|--------------------------------:|--------------|--------------|---|-------------|-------|
-| Ownership                       | 0.1          | 0.05         |   |             | 0.15  |
-| Sales                           | 100          | 500          |   |             | 600   |
-| Received Immediately            | 95           | 475          |   |             | 570   |
-| Percentage Token Representation | 0.6666666667 | 0.3333333333 |   |             | 1     |
-| Rebate Account Contribution     | 5            | 25           |   |             | 30    |
-| Retailer rebate                 | 12           | 6            |   |             | 18    |
-| Total received by Retailer      | 107          | 481          |   |             | 588   |
-| The DAO cut                     |              |              |   | 12          |       |
+|                                 | Retailer A   | Retailer B   | The DAO Cut | Total |
+|--------------------------------:|--------------|--------------|-------------|-------|
+| Ownership                       | 0.1          | 0.05         |             | 0.15  |
+| Sales                           | 100          | 500          |             | 600   |
+| Received Immediately            | 95           | 475          |             | 570   |
+| Percentage Token Representation | 0.6666666667 | 0.3333333333 |             | 1     |
+| Rebate Account Contribution     | 5            | 25           |             | 30    |
+| Retailer rebate                 | 12           | 6            |             | 18    |
+| Total received by Retailer      | 107          | 481          |             | 588   |
+| The DAO cut                     |              |              |  12         |       |
 
 
 It is anticipated that merchants will monitor the levels of participation their retail store are receiving and purchase GiftDAO tokens appropriate to their store. Alternatively merchants will have an option to temporarily acquire, or rent, the voting rights of GiftDAO tokens from holders in out right purchasing is not possible.
