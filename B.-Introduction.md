@@ -63,7 +63,7 @@ The following is an unbalanced example in that one retailer has a high proportio
 | The DAO cut                     |              |              |  12         |       |
 
 
-It is anticipated that merchants will monitor the levels of participation their retail store are receiving and purchase GiftDAO tokens appropriate to their store. Alternatively merchants will have an option to temporarily acquire, or rent, the voting rights of GiftDAO tokens from holders in out right purchasing is not possible.
+It is anticipated that merchants will monitor the levels of participation their retail store are receiving and purchase GiftDAO tokens appropriate to their store. Alternatively merchants will have an option to temporarily acquire, or rent, the voting rights of GiftDAO tokens from holders in the scenario that out right purchasing is not possible.
 
 ## Creation of the GiftDAO tokens
 On launch all current DTH holders will automatically be awarded GiftDAO tokens (GDT) in exactly the same proportion they currently hold in TheDAO. That is to say, if there are 115,000,000 DTH there will be 115,000,000 GDT which on launch of GiftDAO will be instantly trade-able. In this way, even if the proposal to form GiftDAO succeeds but a minority of DTH owners do not want to participate they may liquidate their holdings. Retailers who want to participate in the GiftDAO system will have motivation to purchase these tokens
