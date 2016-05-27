@@ -19,6 +19,18 @@ This following is a very simple illustration of the retailer rebate system and t
 > **Example 1**
 > Customer A buys a 100 Ether redeem card. The 100 Ether are deposited in the GiftDAO Bank account and the customer receives a 100 ether redeem card associated with their account. When customer A uses their 100 Ether redeem card in "Retailer A"'s online store for 100 Ether's worth of goods, the retailer immediately receives 95 Ether from the GiftDAO Bank. The extra 5 Ether paid by the consumer moves into the rebate account. At the end of the rebate calculation period 60% of the rebate fund, 3 Ether in this single transaction example, is paid into theDAOs reward account. The remaining 40% or 2 ether is paid to the retailer. So for this example the retailer's effective discount was 2%.
 
+|                                 | Retailer A |    The DAO Cut | Total |   |   |
+|--------------------------------:|------------|---------------|-------|---|---|
+| Ownership                       | 0.1        |               | 0.1   |   |   |
+| Sales                           | 100        |               | 100   |   |   |
+| Received Immediately            | 95         |               | 95    |   |   |
+| Percentage Token Representation | 1          |               | 1     |   |   |
+| Rebate Account Contribution     | 5          |               | 5     |   |   |
+| Retailer rebate                 | 3          |               | 3     |   |   |
+| Total received by Retailer      | 98         |               | 98    |   |   |
+| The DAO cut                     |            |   2           | 3     |   |   |
+
+
 The following is a balanced example in that retailers had a proportion of redemptions appropriate to their GiftDAO token ownership.
 > **Example 2**
 > Customer A buys a 600 Ether redeem card. The 600 Ether are deposited in the GiftDAO Bank account and the customer recieves a 600 ether redeem card associated with their account. A total of 100,000,000 GiftDAO exist and Retailer A holds 1,000,000 GiftDAO tokens, which yields an representation of 1%. Retailer B holds 5,000,000 GiftDAO tokens, which yields an representation of 5%. This representation is calculated and recorded for each participating retailer at the start of a rebate calculation period. When customer A uses their redeem token in "Retailer A"'s online store she purchases 100 Ether's worth of goods, the retailer immediately receives 95 Ether from the GiftDAO Bank. The extra 5 Ether paid by the consumer moves into the rebate account. Customer A then redeems for 500 Ether at Retailer B. Retailer B immediately receives 475 Ether. The extra 25 Ether is paid into the rebate fund. The rebate fund now contains 30 Ether. At the end of the rebate calculation period TheDAO gets 40% of the rebate fund, 12 Ether. Of the remainder 16.66% (3 ether) is paid to Retailer A while 83.333% (15 Ether) goes to retailer B. This means in total for a 100 Ether redemption retailer A received 98 Ether while retailer B for a 500 Ether redemption received 490 Ether or 98% each.
