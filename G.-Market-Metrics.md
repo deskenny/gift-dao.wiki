@@ -29,10 +29,10 @@ Conservative growth targets are shown below. Year 0, will be for development and
 
 |  	| Year 0 	| Year 1 	| Year 2 	| Year 3 	|
 |--------------------------	|--------	|--------	|--------	|--------	|
-| Total turnover (,000)	| 0 	| 100 	| 2,000 	| 50,000 	|
-| TheDAO return ETH (,000) 	| 0 	| 2 	| 40 	| 1,000 	|
-| TheDAO return USD (,000) 	| 0 	| 21.2 	| 424 	| 10,600 	|
+| Total turnover (,000)	| 0 	| 100 	| 8,000 	| 50,000 	|
+| TheDAO return ETH (,000) 	| 0 	| 2 	| 160 	| 1,000 	|
+| TheDAO return USD (,000) 	| 0 	| 21.2 	| 1696| 10,600 	|
 
-These are conservative estimates give the market is, 50 million ether worldwide represents less than a 1/3 of 1% of the US Gift card market.
+These are conservative estimates given the market opportunity, 50 million ether worldwide represents 3% of the 2015 US Gift card market. Bear in mind that EtherCard will be global and will allow retailers that technology bound to physical cards, enter the electronic sector. 
 
 [Next - IP Rights](https://github.com/deskenny/gift-dao/wiki/H.-IP-Rights)
