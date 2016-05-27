@@ -32,4 +32,4 @@ It is anticipated that merchants will monitor the levels of participation their 
 ## Creation of the GiftDAO tokens
 On launch all current DTH holders will automatically be awarded GiftDAO tokens (GDT) in exactly the same proportion they currently hold in TheDAO. That is to say, if there are 115,000,000 DTH there will be 115,000,000 GDT which on launch of GiftDAO will be instantly trade-able. In this way, even if the proposal to form GiftDAO succeeds but a minority of DTH owners do not want to participate they may liquidate their holdings. Retailers who want to participate in the GiftDAO system will have motivation to purchase these tokens
 
-[Next - Thesis](https://github.com/deskenny/gift-dao/wiki/C.-Thesis)
+[Next - Thesis](https://github.com/deskenny/gift-dao/wiki/C.-Actors)
