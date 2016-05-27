@@ -19,7 +19,7 @@ This following is a very simple illustration of the retailer rebate system and t
 > **Example 1**
 > Customer A buys a 100 Ether redeem card. The 100 Ether are deposited in the GiftDAO Bank account and the customer receives a 100 ether redeem card associated with their account. When customer A uses their 100 Ether redeem card in "Retailer A"'s online store for 100 Ether's worth of goods, the retailer immediately receives 95 Ether from the GiftDAO Bank. The extra 5 Ether paid by the consumer moves into the rebate account. At the end of the rebate calculation period 60% of the rebate fund, 3 Ether in this single transaction example, is paid into theDAOs reward account. The remaining 40% or 2 ether is paid to the retailer. So for this example the retailer's effective discount was 2%.
 
-|                                 | Retailer A |    The DAO Cut | Total |   
+|                                 | Retailer A |    The DAO Reward | Total |   
 |--------------------------------:|------------|---------------|-------|
 | Ownership                       | 0.1        |               | 0.1   |   
 | Sales                           | 100        |               | 100   | 
