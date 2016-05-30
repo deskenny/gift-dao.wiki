@@ -12,6 +12,7 @@ All of these gift certificate provides allow users to exchange crypto currencies
    + [Gyft] (https://www.gyft.com/bitcoin/)
    + [EGifter] (https://www.egifter.com/bitcoin/)
    + [cryptodechange](https://www.cryptodechange.com/)
+   + [GiftOff](https://giftoff.com/)
 
 All the cards purchased through these schemes are individual and so do not benefit from the network effect of belonging to a large grouped offering.
 
