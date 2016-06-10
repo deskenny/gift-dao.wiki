@@ -8,7 +8,9 @@ Our thesis, which we hope to show, is that:
 
 4. We examined the payment terms with the contractor, software alley and ownership of all intellectual property.
 
-A great deal of the final vision of the gift card system, will depend on the shape and delivery of the Sharing Network and Ethereum Computer as delivered by SlockIt. It may be that during the course of their development they are forced to pivot. If this happens, we too will need to respond to change. The paraphrase the agile manifesto "We value, responding to change over following a plan"
+A great deal of the final vision of the gift card system, will depend on the shape and delivery of the Sharing Network and Ethereum Computer as delivered by SlockIt. However in the event that the Sharing network and ethereum computer do not materialize for any unforeseen reason the GiftDAO system has the capability to deliver tangible benefits and will deliver value.
+
+To paraphrase the agile manifesto "We value responding to change, over following a plan"
 
 
 [Finished- Home](https://github.com/deskenny/gift-dao/wiki)
