@@ -18,6 +18,7 @@ Year one, proposal figures show just 6 months for sales and marketing, with bulk
 |            | Total                     | 44900 | 682480 | 614232 |   |
 
 Year 2 proposal figures as follows
+
 | Proposal 2 |                           | Ether | USD    | EURO   |   |
 |-----------:|---------------------------|-------|--------|--------|---|
 |            | Project Manager           | 7000  | 106400 | 95760  |   |
