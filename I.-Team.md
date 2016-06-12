@@ -9,9 +9,6 @@ Software developer, agile alliance certified scrum master, software engineering 
 ### 2. Name temporarily withheld
 Certified chartered accountant, with 5 years audit and company accounting experience in addition to software test experience.
 
-### 3. Name temporarily withheld 
-Talented software developer with 18 years experience developing and delivering successful software projects.
-
 A multi disciplinary team capable of delivering a quality product to the DAO.
 
 
